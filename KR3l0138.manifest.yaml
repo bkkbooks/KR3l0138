@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3l0138_001.yaml, hash: 'sha256:43d345b882c654d0d478e498052a4174d53928d2e026f46a2a72dbb051c3d205'}
+  - {seq: 1, filename: KR3l0138_001.yaml, hash: 'sha256:62254d00d629cc16e471a73cfb09daa37d33ba966a838134054e08cf1a8a9083'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3l0138_001.markers.yaml, hash: 'sha256:1ae75c1b9a5ebb57edeff00b7f4210e192acc9afdb77e1ba69cd1d04f6923031'}
+  - {seq: 1, role: markers, filename: assets/KR3l0138_001.markers.yaml, hash: 'sha256:79feaf9f60b42362c69c417f9452c0066bb9c279d44d9a7c97d4b4db1876192f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 太古蠶馬記
   type: section
   level: 1
-hash: sha256:3239279bcda3637a7a62ecb756ff7292fc26f6ee9369afb57c9b067f46fb418b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a8f672f292365fa41e820c63b2f975f224c204cc9815a3f499927755039040c7
