@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3l0138/v1
 canonical_location: https://kanripo.org/bkk/KR3l0138/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 太古蠶馬記
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3l0138_001.yaml, hash: 'sha256:62254d00d629cc16e471a73cfb09daa37d33ba966a838134054e08cf1a8a9083'}
+  - {seq: 1, filename: KR3l0138_001.yaml, hash: 'sha256:1675e0d5e99948bfeab592c8dbcfba2c8828af9319658580bc40363eb18fa2d3'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3l0138_001.markers.yaml, hash: 'sha256:79feaf9f60b42362c69c417f9452c0066bb9c279d44d9a7c97d4b4db1876192f'}
+  - {seq: 1, role: markers, filename: assets/KR3l0138_001.markers.yaml, hash: 'sha256:762068cd69c4071901c41a15e688a0142e1bfe95cd9b53d77ab3f217b9e0152f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 太古蠶馬記
   type: section
   level: 1
-hash: sha256:a8f672f292365fa41e820c63b2f975f224c204cc9815a3f499927755039040c7
+hash: sha256:b4463073ff6579729ec8c19864670d54c84919635e3b920f2196068ff64b0b6a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
